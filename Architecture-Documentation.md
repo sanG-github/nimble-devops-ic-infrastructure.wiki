@@ -8,9 +8,9 @@ The infrastructure is hosted on AWS and relies on various AWS services, includin
 
 - Instance Type: `db.t3.micro`
 
-### ElastiCache Instance Type
+### ElastiCache Node Type
 
-- Instance Type: `cache.t3.micro`
+- Node Type: `cache.t2.micro`
 
 ### ECS Fargate Instance Type
 
