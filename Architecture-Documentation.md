@@ -2,11 +2,11 @@ This document outlines the software and hardware requirements for running the in
 
 ## Required Hardware
 
-The infrastructure is hosted on AWS and relies on various AWS services, including ECS with Fargate launch type, RDS, and ElastiCache. Migrating to a different cloud provider is possible, thanks to Terraform's flexibility.
+The infrastructure is hosted on AWS and relies on various AWS services, including ECS with Fargate launch type, RDS, and ElastiCache.
 
 ### RDS Instance Type
 
-- Instance Type: `db.t3.micro`
+- Instance Type: `db.t3.medium`
 
 ### ElastiCache Node Type
 
@@ -44,7 +44,6 @@ All variables should be set as Terraform variables, and the 'sensitive' flag sho
 |:-----------------------------|-------------|
 | AWS_ACCESS_KEY_ID            | SENSITIVE   |
 | AWS_SECRET_ACCESS_KEY        | SENSITIVE   |
-| bastion_allowed_ip_connection| SENSITIVE   |
 
 These variables should be configured for `staging` and `production` workspaces. If both environments share those variables, you can set them in the [Variable Sets](https://developer.hashicorp.com/terraform/tutorials/cloud/cloud-multiple-variable-sets).
 
